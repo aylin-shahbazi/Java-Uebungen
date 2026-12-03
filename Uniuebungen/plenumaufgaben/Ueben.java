@@ -1,22 +1,13 @@
 package plenumaufgaben;
 
-import java.io.File;
-import java.io.FileNotFoundException;
-import java.util.*;
-
 public class Ueben {
-    Scanner scanner;
 
-    public static void main(String[] args) throws FileNotFoundException {
-        File f = new File("Sechsd.txt");
-        System.out.println(f.exists());
-        System.out.println(f.getAbsolutePath());
+    public static void main(String[] args) {
 
-       try (Scanner input = new Scanner(new File("Sechsd.txt"))) {
-           while (input.hasNextLine()) {
-               String text = input.nextLine();
-               System.out.println(text);
-           }
-       }
+        Point[] coords = new Point[2];
+
+        for (int i =0; i < coords.length; i++) {
+            coords[i] = new Point();
+        }
     }
 }
