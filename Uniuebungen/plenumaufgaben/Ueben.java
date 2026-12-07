@@ -1,26 +1,29 @@
 package plenumaufgaben;
 
 import java.util.*;
+import java.awt.Point;
 
 public class Ueben {
 
     public static void main(String[] args) {
 
-        double[][] temperaturen = new double[3][5];
-        temperaturen[0][3] = 23.5;
-        temperaturen[2][0] = 19.0;
+        ArrayList<Point> punkte = new ArrayList<>();
+        punkte.add(new Point(5, 3));
+        punkte.add(new Point(6, 2));
+        Point p = punkte.get(1);
+        System.out.println(punkte.toString());
 
-        print(temperaturen);
-        System.out.println(Arrays.deepToString(temperaturen));
-    }
-    public static void print(double[][] grid) {
+        ArrayList<String> list = new ArrayList<>();
+        System.out.println("list = " + list);
+        list.add("Fakultät IV");
+        System.out.println("list = " + list);
+        list.add("Informatik");
+        System.out.println("list = " + list);
+        list.add("Programmieren");
+        System.out.println("list = " + list);
+        list.add("Collections");
+        System.out.println("list = " + list);
 
-        for (int i = 0; i < grid.length; i++) {
-            for (int j = 0; j < grid[i].length; j++) {
-                System.out.print(grid[i][j] + " ");
-            }
-            System.out.println();
-        }
     }
 
 }
