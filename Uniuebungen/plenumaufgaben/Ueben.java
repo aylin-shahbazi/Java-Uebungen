@@ -1,28 +1,22 @@
 package plenumaufgaben;
 
 import java.util.*;
-import java.awt.Point;
 
 public class Ueben {
 
     public static void main(String[] args) {
 
-        ArrayList<Point> punkte = new ArrayList<>();
-        punkte.add(new Point(5, 3));
-        punkte.add(new Point(6, 2));
-        Point p = punkte.get(1);
-        System.out.println(punkte.toString());
+        ArrayList<Integer> liste = new ArrayList<>();
 
-        ArrayList<String> list = new ArrayList<>();
-        System.out.println("list = " + list);
-        list.add("Fakultät IV");
-        System.out.println("list = " + list);
-        list.add("Informatik");
-        System.out.println("list = " + list);
-        list.add("Programmieren");
-        System.out.println("list = " + list);
-        list.add("Collections");
-        System.out.println("list = " + list);
+        liste.add(10);
+        liste.add(20);
+
+        Collections.addAll(liste, 30, 40, 50);
+        System.out.println(liste);
+        int suche = Collections.binarySearch(liste, 30);
+        System.out.println("Index von 30: " +suche);
+        int minimum = Collections.min(liste);
+        System.out.println("Min: " + minimum);
 
     }
 
