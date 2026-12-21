@@ -6,17 +6,25 @@ public class Ueben {
 
     public static void main(String[] args) {
 
-        ArrayList<Integer> liste = new ArrayList<>();
+        System.out.println(fakultaetIter(5));
+        System.out.println(fakultaetRek(5));
 
-        liste.add(10);
-        liste.add(20);
+    }
 
-        Collections.addAll(liste, 30, 40, 50);
-        System.out.println(liste);
-        int suche = Collections.binarySearch(liste, 30);
-        System.out.println("Index von 30: " +suche);
-        int minimum = Collections.min(liste);
-        System.out.println("Min: " + minimum);
+    public static long fakultaetIter(int n) {
+        long produkt = 1;
+        for (int i = 1; i <= n; i++) {
+            produkt *= i;
+        }
+        return produkt;
+    }
+
+    public static long fakultaetRek(int n) {
+        if (n == 0) {
+            return 1;
+        } else {
+            return n * fakultaetRek(n - 1);
+        }
 
     }
 
