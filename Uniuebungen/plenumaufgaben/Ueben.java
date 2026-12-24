@@ -6,25 +6,15 @@ public class Ueben {
 
     public static void main(String[] args) {
 
-        System.out.println(fakultaetIter(5));
-        System.out.println(fakultaetRek(5));
+        StringBuilder sb = new StringBuilder();
+        Formatter formatter = new Formatter(sb, Locale.GERMANY);
+        formatter.format("%,10.2f%n", 1203.59);
+        String s = sb.toString();
+        System.out.println(s);
 
-    }
 
-    public static long fakultaetIter(int n) {
-        long produkt = 1;
-        for (int i = 1; i <= n; i++) {
-            produkt *= i;
-        }
-        return produkt;
-    }
 
-    public static long fakultaetRek(int n) {
-        if (n == 0) {
-            return 1;
-        } else {
-            return n * fakultaetRek(n - 1);
-        }
+
 
     }
 
